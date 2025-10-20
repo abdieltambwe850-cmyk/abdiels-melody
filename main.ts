@@ -1,0 +1,12 @@
+basic.forever(function () {
+    music.play(music.stringPlayable("G G B C5 B E E E ", 230), music.PlaybackMode.UntilDone)
+    music.play(music.stringPlayable("G A D E G A D E ", 120), music.PlaybackMode.UntilDone)
+    music.play(music.stringPlayable("E B B A A F E E ", 230), music.PlaybackMode.UntilDone)
+    music.play(music.stringPlayable("B A A - F F E D ", 230), music.PlaybackMode.UntilDone)
+    music.play(music.stringPlayable("E G F E E G F E ", 120), music.PlaybackMode.UntilDone)
+    music.play(music.stringPlayable("E F - - - G F E ", 120), music.PlaybackMode.UntilDone)
+    music.play(music.stringPlayable("E B C5 A B G A F ", 120), music.PlaybackMode.UntilDone)
+    music.play(music.stringPlayable("- - A B G F E - ", 120), music.PlaybackMode.UntilDone)
+    music.play(music.stringPlayable("D F G A - F G C5 ", 120), music.PlaybackMode.UntilDone)
+    music.play(music.stringPlayable("D F G A D F A C5 ", 120), music.PlaybackMode.UntilDone)
+})
